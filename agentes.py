@@ -9,8 +9,8 @@ from mosca_seguranca import MoscaSeguranca
 AGENTES = ["Vendas", "Redes", "Catálogo", "Caixa", "Atendimento"]
 
 LOJAS = {
-    "Morfeu Loja": {
-        "link": "https://luciano47.github.io/morfeu-loja/",
+    "Rendas Nordestinas": {
+        "link": "https://luciano47.github.io/rendas-nordestinas/",
         "material": "biquíni, canga e lingerie de renda importada",
         "publico": "todos os tamanhos, para todos",
         "emoji": "🛍️",
